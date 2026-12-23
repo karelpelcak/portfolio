@@ -19,6 +19,9 @@ Název Workeru a další nastavení jsou ve `cloudflare.config.ts`.
 - `src/content.ts`: texty, projekty, stack a odkazy
 - `link.html`, `src/Links.tsx`, `src/linkList.ts`: stránka /link s odkazy
 - `src/App.tsx`, `src/Lift.tsx`: obsah stránky a výtah z The Endless Floor
+- `src/seo.ts`: strukturovaná data, `llms.txt`, `robots.txt` a `sitemap.xml`, všechno se skládá z `content.ts`
+- `build/prerender.ts`: při buildu vloží obsah stránek přímo do HTML, aby ho četli i roboti bez JavaScriptu
+- `index.html`, `link.html`: titulky a popisy pro vyhledávače a sdílení, náhled je `public/nahled.jpg`
 - `src/world/`: 3D scéna v three.js
   - `tech.ts`: kostky (název, barva, logo)
   - `formations.ts`: co se z kostek a skla skládá v jednotlivých scénách

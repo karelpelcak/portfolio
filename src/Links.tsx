@@ -24,7 +24,7 @@ export function Links() {
         <ul>
           {linkRows.map((l, i) => (
             <li key={l.id} data-on={i === active || undefined}>
-              <a href={l.href} data-row={i} onPointerEnter={pick(i)} onPointerLeave={pick(null)} onFocus={pick(i)} onBlur={pick(null)}>
+              <a href={l.href} rel={l.id === 'portfolio' ? undefined : 'me'} data-row={i} onPointerEnter={pick(i)} onPointerLeave={pick(null)} onFocus={pick(i)} onBlur={pick(null)}>
                 <span className="cube" data-cube aria-hidden="true" style={{ color: l.color }} />
                 <b>{l.name}</b>
                 <span className="handle">{l.handle}</span>

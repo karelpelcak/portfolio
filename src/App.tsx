@@ -59,7 +59,7 @@ export default function App() {
       <main>
         <header data-scene="hero" className="hero">
           <h1 data-name>Karel Pelčák</h1>
-          <p>Fullstack, AI, desktop a mobilní vývojář.</p>
+          <p>Fullstack, AI, desktop a mobilní vývojář ze Zlína.</p>
           <small className="hint">Chyť kostku a hoď s ní.</small>
         </header>
 

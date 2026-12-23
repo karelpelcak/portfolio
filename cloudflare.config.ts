@@ -6,7 +6,7 @@ export default defineConfig({
 		compatibilityDate: "2026-12-01",
 		domains: ["karelpelcak.eu", "www.karelpelcak.eu"],
 		assets: {
-			notFoundHandling: "single-page-application",
+			notFoundHandling: "404-page",
 		},
 	},
 });

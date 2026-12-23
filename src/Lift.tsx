@@ -43,7 +43,7 @@ export function Lift() {
       <div className="pin">
         <div className="cabin" data-shut={moving || undefined}>
           {rooms.map((src, i) => (
-            <img key={src} src={src} alt={i === room ? 'Záběr ze hry The Endless Floor' : ''} hidden={i !== room} />
+            <img key={src} src={src} alt={i === room ? 'Záběr ze hry The Endless Floor' : ''} hidden={i !== room} loading="lazy" />
           ))}
           <div className="floor-text">
             <h2>The Endless Floor</h2>
