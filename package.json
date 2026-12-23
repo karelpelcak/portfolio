@@ -1,35 +1,32 @@
 {
-  "name": "karelpelcak_portfolio",
-  "version": "0.1.0",
+  "name": "karelpelcak-site",
   "private": true,
+  "version": "0.0.0",
+  "type": "module",
   "scripts": {
-    "dev": "next dev",
-    "build": "next build",
-    "start": "next start"
+    "dev": "vite",
+    "build": "tsc -b && vite build",
+    "lint": "oxlint",
+    "preview": "bun run build && vite preview",
+    "deploy": "bun run build && cf deploy --prebuilt"
   },
   "dependencies": {
-    "@phosphor-icons/react": "^2.1.10",
-    "@vercel/analytics": "^2.0.1",
-    "@vercel/speed-insights": "^2.0.0",
-    "next": "16.2.10",
-    "react": "19.2.4",
-    "react-dom": "19.2.4",
-    "resend": "^6.17.2"
+    "@fontsource-variable/mona-sans": "^5.3.1",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "three": "^0.188.0"
   },
   "devDependencies": {
-    "@tailwindcss/postcss": "^4",
-    "@types/node": "^20",
-    "@types/react": "^19",
-    "@types/react-dom": "^19",
-    "tailwindcss": "^4",
-    "typescript": "^5"
-  },
-  "ignoreScripts": [
-    "sharp",
-    "unrs-resolver"
-  ],
-  "trustedDependencies": [
-    "sharp",
-    "unrs-resolver"
-  ]
+    "@cloudflare/vite-plugin": "^2.2.3",
+    "@types/node": "^26.6.12",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "@types/three": "^0.188.0",
+    "@vitejs/plugin-react": "^6.3.1",
+    "cf": "^1.3.0",
+    "oxlint": "^1.98.0",
+    "simple-icons": "^16.41.0",
+    "typescript": "~7.1.2",
+    "vite": "^8.4.5"
+  }
 }
